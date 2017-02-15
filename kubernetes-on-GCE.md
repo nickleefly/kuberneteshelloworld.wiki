@@ -15,11 +15,11 @@ Deploying the Pods
 * frontend-service.yaml – Service “frontend-service” an external load balancer for the frontend Pods that allows Web traffic.
 
 We deploy the Replication Controller and backend Pods by running the following command:
-?
+
 kubectl create -f backend-controller.yaml
 
 And verify that this Replication Controller is created
-?
+
 kubectl get rc
 
 kubectl get pods -o wide
