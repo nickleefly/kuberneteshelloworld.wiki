@@ -31,3 +31,5 @@ kubectl get svc nginx-service
 kubectl get pods -o wide
 kubectl scale rc show-rc --replicas=5
 ```
+
+[kubectl scale](https://kubernetes.io/docs/user-guide/kubectl/kubectl_scale/)
