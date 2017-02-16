@@ -29,4 +29,5 @@ kubectl get svc
 kubectl get svc kubernetes
 kubectl get svc nginx-service
 kubectl get pods -o wide
+kubectl scale rc show-rc --replicas=5
 ```
