@@ -1,6 +1,7 @@
 http://omerio.com/2016/01/02/getting-started-with-kubernetes-on-google-container-engine/
 https://github.com/omerio/kubernetes-graphviz
 
+some example yaml files in [docs/tutorials/connecting-apps](https://github.com/kubernetes/kubernetes.github.io/tree/master/docs/tutorials/connecting-apps)
 ```
 gcloud container clusters create my-app
 gcloud container clusters create my-app \
